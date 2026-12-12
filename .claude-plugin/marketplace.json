@@ -1,0 +1,14 @@
+{
+  "name": "claude-esteira",
+  "description": "Esteira de demandas para o Claude Code.",
+  "owner": {
+    "name": "gustavoralmeida"
+  },
+  "plugins": [
+    {
+      "name": "esteira",
+      "source": "./",
+      "description": "Uma ficha por demanda, um chat por etapa, passagem só com prova."
+    }
+  ]
+}

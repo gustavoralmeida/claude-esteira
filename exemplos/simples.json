@@ -1,0 +1,11 @@
+{
+  "pastas": [],
+  "hospedagem": "github",
+  "etapas": [
+    { "id": "analise", "rotulo": "Análise", "grupo": "Em análise" },
+    { "id": "desenvolvimento", "rotulo": "Desenvolvimento", "grupo": "Em desenvolvimento" },
+    { "id": "review", "rotulo": "Review", "grupo": "Em review", "destino": "main" }
+  ],
+  "gruposExtras": ["Dúvidas", "Achados", "Code review"],
+  "grupos": {}
+}

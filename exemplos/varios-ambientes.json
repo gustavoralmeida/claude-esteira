@@ -1,0 +1,14 @@
+{
+  "pastas": [],
+  "hospedagem": "gitlab",
+  "etapas": [
+    { "id": "analise", "rotulo": "Análise", "grupo": "Em análise" },
+    { "id": "desenvolvimento", "rotulo": "Desenvolvimento", "grupo": "Em desenvolvimento" },
+    { "id": "mr-dev", "rotulo": "MR dev", "grupo": "MR dev", "destino": "develop" },
+    { "id": "qa", "rotulo": "QA", "grupo": "MR QA", "origem": "develop", "destino": "release", "exigeEvidencia": true },
+    { "id": "pre-producao", "rotulo": "Pré-produção", "grupo": "MR pré-produção", "origem": "release", "destino": "staging", "opcional": true },
+    { "id": "producao", "rotulo": "Produção", "grupo": "MR produção", "origem": "staging", "destino": "main" }
+  ],
+  "gruposExtras": ["Dúvidas", "Achados", "Code review"],
+  "grupos": {}
+}

@@ -1,0 +1,10 @@
+{
+  "name": "esteira",
+  "version": "0.1.0",
+  "description": "Esteira de demandas para o Claude Code: uma ficha por demanda, um chat por etapa e passagem de etapa só com prova e com o seu ok.",
+  "author": {
+    "name": "gustavoralmeida"
+  },
+  "license": "MIT",
+  "repository": "https://github.com/gustavoralmeida/claude-esteira"
+}
